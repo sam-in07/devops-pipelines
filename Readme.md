@@ -344,3 +344,69 @@ Let's get started!
 What's next?
   Start your application by running → docker compose up --build
   Your application will be available at http://localhost:5173
+
+
+
+
+
+
+  vite-project> docker comporse up
+docker: unknown command: docker comporse
+
+Run 'docker --help' for more information
+PS D:\pycharms_projets\devops-pipelines\vite-project> docker compose up
+[+] Building 28.0s (15/15) FINISHED                                                                                                                     
+ => [internal] load local bake definitions                                                                                                         0.0s
+ => => reading from stdin 555B                                                                                                                     0.0s
+ => [internal] load build definition from Dockerfile                                                                                               0.1s
+ => => transferring dockerfile: 1.40kB                                                                                                             0.0s
+ => [internal] load metadata for docker.io/library/node:20-alpine                                                                                  2.1s
+ => [auth] library/node:pull token for registry-1.docker.io                                                                                        0.0s
+ => [internal] load .dockerignore                                                                                                                  0.1s
+ => => transferring context: 663B                                                                                                                  0.0s
+ => [1/7] FROM docker.io/library/node:20-alpine@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293                            0.1s
+ => => resolve docker.io/library/node:20-alpine@sha256:fb4cd12c85ee03686f6af5362a0b0d56d50c58a04632e6c0fb8363f609372293                            0.1s
+ => [internal] load build context                                                                                                                  0.2s
+ => => transferring context: 136.82kB                                                                                                              0.1s
+ => CACHED [2/7] RUN addgroup app && adduser -S -G app app                                                                                         0.0s
+ => CACHED [3/7] WORKDIR /app                                                                                                                      0.0s
+ => [4/7] COPY package*.json ./                                                                                                                    0.1s
+ => [5/7] RUN chown -R app:app .                                                                                                                   0.5s
+ => [6/7] RUN npm install                                                                                                                         12.6s
+ => [7/7] COPY . .                                                                                                                                 0.2s
+ => exporting to image                                                                                                                            11.0s
+ => => exporting layers                                                                                                                            8.6s
+ => => exporting manifest sha256:da89532fe923a5bc6ab59024dba5b92c84feb8ea7f788c72e6241ff44af0cc38                                                  0.1s
+ => => exporting config sha256:b98feec74e21af13bcccae546946ac6bd1b7c289954899c5e5f08b71699bbc63                                                    0.0s
+ => => exporting attestation manifest sha256:7a2a2be4511b01e7a80e4611dab6119523d8084d153112e9b3335e57e929287b                                      0.1s
+ => => exporting manifest list sha256:c8400d955a7b4d5994cd588f067dbbeef468116d819a0a69de9d36a23b42c038                                             0.0s
+ => => naming to docker.io/library/vite-project-web:latest                                                                                         0.0s
+ => => unpacking to docker.io/library/vite-project-web:latest                                                                                      2.0s
+ => resolving provenance for metadata file                                                                                                         0.1s
+[+] up 3/3
+ ✔ Image vite-project-web       Built                                                                                                              35.9s
+ ✔ Network vite-project_default Created                                                                                                             0.1s
+ ✔ Container vite-project-web-1 Created                                                                                                             0.9s
+Attaching to web-1
+web-1  | 
+web-1  | > vite-project@0.0.0 dev
+web-1  | > vite
+web-1  | 
+web-1  | 
+web-1  |   VITE v8.4.3  ready in 913 ms
+web-1  | 
+web-1  |   ➜  Local:   http://localhost:5173/
+web-1  |   ➜  Network: use --host to expose
+
+
+v View in Docker Desktop   o View Config   w Enable Watch   d Detach
+
+
+
+
+
+
+
+
+
+
