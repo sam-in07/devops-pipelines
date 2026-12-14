@@ -305,3 +305,42 @@ sudo docker compose up
 
 
 ```
+
+
+vite-project> docker init
+
+Welcome to the Docker Init CLI!
+
+This utility will walk you through creating the following files with sensible defaults for your project:
+  - .dockerignore
+  - Dockerfile
+  - compose.yaml
+  - README.Docker.md
+
+Let's get started!
+
+? What application platform does your project use? Node                                                                                                 
+? What version of Node do you want to use? (24.11.1)                                                                                                    
+                                                                                                                                                        
+? What version of Node do you want to use? 24.11.1                                                                                                      
+? Which package manager do you want to use? npm                                                                                                         
+? Do you want to run "npm run build" before starting your server? No                                                                                    
+? What command do you want to use to start the app? [tab for suggestions] npm run dev                                                                   
+                                                                                                                                                        
+? What command do you want to use to start the app? npm run dev                                                                                         
+? What port does your server listen on? 5173                                                                                                            
+                                                                                                                                                        
+? What port does your server listen on? 5173                                                                                                            
+
+✔ Created → .dockerignore
+✔ Created → Dockerfile
+✔ Created → compose.yaml
+✔ Created → README.Docker.md
+
+→ Your Docker files are ready!
+  Review your Docker files and tailor them to your application.
+  Consult README.Docker.md for information about using the generated files.
+
+What's next?
+  Start your application by running → docker compose up --build
+  Your application will be available at http://localhost:5173
